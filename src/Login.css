@@ -1,0 +1,169 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Login Background */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(
+    135deg,
+    #eee8ff,
+    #dcd0ff,
+    #f5edff,
+    #e5dcff
+  );
+}
+
+/* Glass Login Card */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 42px;
+  background: rgba(255, 255, 255, 0.38);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(104, 76, 160, 0.15);
+}
+
+/* Heading */
+.login-card h1 {
+  text-align: center;
+  color: #59427d;
+  font-size: 29px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.login-subtitle {
+  text-align: center;
+  color: #81709c;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+/* Form Group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #62517e;
+  margin-bottom: 9px;
+}
+
+/* Input Fields */
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid rgba(164, 142, 205, 0.35);
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.55);
+  color: #51416e;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-group input::placeholder {
+  color: #a69ab9;
+}
+
+.form-group input:focus {
+  border-color: #a58ad6;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 0 3px rgba(165, 138, 214, 0.12);
+}
+
+/* Password Wrapper */
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding: 14px 45px 14px 14px;
+}
+
+/* Password Eye Button */
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border: none;
+  background: transparent;
+  color: #7655ad;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Login Button */
+.login-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #9273c7, #7655ad);
+  color: #ffffff;
+  border: none;
+  border-radius: 11px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(118, 85, 173, 0.22);
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: linear-gradient(135deg, #8060b7, #67459e);
+  transform: translateY(-2px);
+}
+
+/* Register Link */
+.register-link {
+  text-align: center;
+  margin-top: 25px;
+  color: #82739b;
+  font-size: 14px;
+}
+
+.register-link span {
+  color: #7655ad;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-link span:hover {
+  color: #57388e;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 32px 24px;
+  }
+
+  .login-card h1 {
+    font-size: 25px;
+  }
+}

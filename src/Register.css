@@ -1,0 +1,140 @@
+
+/* Register Page */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(
+    135deg,
+    #eee8ff,
+    #dcd0ff,
+    #f5edff,
+    #e5dcff
+  );
+}
+
+/* Register Card */
+.register-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.38);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 10px 35px rgba(103, 75, 150, 0.15);
+  text-align: center;
+}
+
+.register-card h1 {
+  color: #59427d;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.register-subtitle {
+  color: #81709c;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* Form Fields */
+.register-form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 22px;
+}
+
+.register-form-group label {
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #62517e;
+  margin-bottom: 9px;
+}
+
+.register-form-group input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d5c8eb;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  color: #40334f;
+  transition: 0.3s;
+}
+
+.register-form-group input:focus {
+  border-color: #9273c7;
+  box-shadow: 0 0 0 3px rgba(146, 115, 199, 0.12);
+}
+
+/* Register Button */
+.register-button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #9273c7, #7655ad);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(118, 85, 173, 0.25);
+}
+
+/* Login Link */
+.login-link {
+  margin-top: 25px;
+  color: #81709c;
+  font-size: 14px;
+}
+
+.login-link span {
+  color: #7655ad;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .register-card {
+    padding: 30px 22px;
+  }
+
+  .register-card h1 {
+    font-size: 24px;
+  }
+}
+
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding-right: 45px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
