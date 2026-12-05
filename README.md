@@ -1,14 +1,14 @@
 # User Management System – Frontend
 
-A responsive User Management System frontend built using React.js and Vite. This application allows users and administrators to manage user accounts through a clean and user-friendly dashboard.
+A responsive and user-friendly **User Management System** frontend built using **React.js and Vite**. This application provides an intuitive dashboard for administrators and users to manage user accounts with role-based access control and secure authentication.
 
 ## Project Repositories
 
 ### Frontend Repository
-https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_Frontend
+[Syntecxhub User Management System – Frontend](https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_Frontend)
 
 ### Backend Repository
-https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_System
+[Syntecxhub User Management System – Backend](https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_System)
 
 ## Features
 
@@ -32,49 +32,108 @@ https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_System
 - React.js
 - Vite
 - JavaScript
-- CSS3
 - HTML5
+- CSS3
 - Axios / Fetch API
 - Font Awesome
 
 ## Backend Integration
 
-This frontend communicates with the User Management System REST API.
+This frontend communicates with the **User Management System REST API** built using Node.js, Express.js, and MongoDB.
 
-Backend API URL (local development):
+### Backend API URL
+
+For local development:
 
 `http://localhost:5000/api/users`
 
-## Installation
+Make sure the backend server and MongoDB are running before using the frontend application.
 
-1. Clone the repository:
+## Installation and Setup
 
-   `git clone https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_Frontend.git`
+### Prerequisites
 
-2. Navigate to the project folder:
+Make sure the following are installed:
 
-   `cd Syntecxhub_User_Management_Frontend`
+- Node.js
+- npm
+- Git
 
-3. Install dependencies:
+### 1. Clone the Repository
 
-   `npm install`
+```bash
+git clone https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_Frontend.git
+```
 
-4. Start the development server:
+### 2. Navigate to the Project Folder
 
-   `npm run dev`
+```bash
+cd Syntecxhub_User_Management_Frontend
+```
 
-5. Open the application in your browser:
+### 3. Install Dependencies
 
-   `http://localhost:5173`
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+### 5. Open the Application
+
+Open the following URL in your browser:
+
+`http://localhost:5173`
 
 ## Backend Setup
 
-Make sure the backend server and MongoDB are running before using the application.
+The frontend requires the backend API to be running.
 
-Backend repository:
+Follow these steps:
 
-https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_System
+1. Clone the backend repository.
+2. Install the backend dependencies using `npm install`.
+3. Configure the backend `.env` file.
+4. Make sure MongoDB is running.
+5. Start the backend server using `npm run dev`.
+
+### Backend Repository
+
+[View Backend Source Code](https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_System)
+
+## Project Structure
+
+```text
+Syntecxhub_User_Management_Frontend/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+*Note: This is a general project structure. Adjust the folder names if they differ from your actual project.*
 
 ## Internship Project
 
-Developed as part of the Syntecxhub Web Development Internship.
+Developed as part of the **Syntecxhub Web Development Internship**.
+
+This project demonstrates practical experience in building responsive React applications, integrating REST APIs, implementing authentication, and creating role-based user management dashboards.
+
+---
+
+**Developed using React.js, Vite, JavaScript, and CSS3.**
