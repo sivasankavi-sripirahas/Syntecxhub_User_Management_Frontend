@@ -1,16 +1,80 @@
-# React + Vite
+# User Management System – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive User Management System frontend built using React.js and Vite. This application allows users and administrators to manage user accounts through a clean and user-friendly dashboard.
 
-Currently, two official plugins are available:
+## Project Repositories
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Frontend Repository
+https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_Frontend
 
-## React Compiler
+### Backend Repository
+https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_System
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- User Login
+- User Registration
+- Admin Dashboard
+- User Dashboard
+- View All Users
+- Add New Users (Admin only)
+- Update User Details
+- Delete Users (Admin only)
+- Search Users
+- User Statistics
+- Role-Based Access Control
+- JWT Authentication
+- Responsive User Interface
+- Logout Functionality
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- CSS3
+- HTML5
+- Axios / Fetch API
+- Font Awesome
+
+## Backend Integration
+
+This frontend communicates with the User Management System REST API.
+
+Backend API URL (local development):
+
+`http://localhost:5000/api/users`
+
+## Installation
+
+1. Clone the repository:
+
+   `git clone https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_Frontend.git`
+
+2. Navigate to the project folder:
+
+   `cd Syntecxhub_User_Management_Frontend`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the application in your browser:
+
+   `http://localhost:5173`
+
+## Backend Setup
+
+Make sure the backend server and MongoDB are running before using the application.
+
+Backend repository:
+
+https://github.com/sivasankavi-sripirahas/Syntecxhub_User_Management_System
+
+## Internship Project
+
+Developed as part of the Syntecxhub Web Development Internship.
